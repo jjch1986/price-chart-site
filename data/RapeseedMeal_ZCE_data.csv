@@ -1,5 +1,4 @@
 date,open,high,low,close,aggregate_open_interest,aggregate_volume,cot_commercial_net,specs_positioning,ma20,ma50,commodity,ticker
-2021-12-24,2946.0,2988.0,2930.0,2983.0,,631254,,,,,ZCE Rapeseed Meal,RM0
 2021-12-27,2989.0,2989.0,2926.0,2936.0,,548832,,,,,ZCE Rapeseed Meal,RM0
 2021-12-28,2947.0,2998.0,2942.0,2963.0,,745849,,,,,ZCE Rapeseed Meal,RM0
 2021-12-29,2963.0,2964.0,2914.0,2931.0,,636693,,,,,ZCE Rapeseed Meal,RM0
@@ -18,7 +17,7 @@ date,open,high,low,close,aggregate_open_interest,aggregate_volume,cot_commercial
 2022-01-18,2871.0,2886.0,2855.0,2872.0,,360949,,,,,ZCE Rapeseed Meal,RM0
 2022-01-19,2856.0,2909.0,2832.0,2899.0,,609735,,,,,ZCE Rapeseed Meal,RM0
 2022-01-20,2903.0,2969.0,2892.0,2959.0,,563170,,,,,ZCE Rapeseed Meal,RM0
-2022-01-21,2959.0,3020.0,2955.0,3004.0,,536218,,,2937.95,,ZCE Rapeseed Meal,RM0
+2022-01-21,2959.0,3020.0,2955.0,3004.0,,536218,,,,,ZCE Rapeseed Meal,RM0
 2022-01-24,2999.0,3042.0,2996.0,3022.0,,610340,,,2939.9,,ZCE Rapeseed Meal,RM0
 2022-01-25,3020.0,3039.0,2990.0,3033.0,,536015,,,2944.75,,ZCE Rapeseed Meal,RM0
 2022-01-26,3031.0,3060.0,3017.0,3055.0,,481075,,,2949.35,,ZCE Rapeseed Meal,RM0
@@ -48,7 +47,7 @@ date,open,high,low,close,aggregate_open_interest,aggregate_volume,cot_commercial
 2022-03-08,3880.0,4098.0,3790.0,4052.0,,784125,,,3599.6,,ZCE Rapeseed Meal,RM0
 2022-03-09,4018.0,4197.0,4011.0,4131.0,,870708,,,3635.15,,ZCE Rapeseed Meal,RM0
 2022-03-10,4052.0,4100.0,3981.0,4069.0,,564879,,,3666.4,,ZCE Rapeseed Meal,RM0
-2022-03-11,4090.0,4150.0,4046.0,4084.0,,257734,,,3699.45,3305.48,ZCE Rapeseed Meal,RM0
+2022-03-11,4090.0,4150.0,4046.0,4084.0,,257734,,,3699.45,,ZCE Rapeseed Meal,RM0
 2022-03-14,4050.0,4061.0,3946.0,4038.0,,333714,,,3730.2,3326.58,ZCE Rapeseed Meal,RM0
 2022-03-15,4028.0,4076.0,3906.0,3910.0,,330876,,,3754.9,3346.06,ZCE Rapeseed Meal,RM0
 2022-03-16,3905.0,4032.0,3856.0,4021.0,,251560,,,3784.55,3367.22,ZCE Rapeseed Meal,RM0
@@ -1209,3 +1208,4 @@ date,open,high,low,close,aggregate_open_interest,aggregate_volume,cot_commercial
 2026-12-18,2169.0,2205.0,2166.0,2186.0,,515950,,,2236.65,2250.8,ZCE Rapeseed Meal,RM0
 2026-12-21,2189.0,2224.0,2187.0,2219.0,,467280,,,2236.9,2247.94,ZCE Rapeseed Meal,RM0
 2026-12-22,2225.0,2232.0,2204.0,2206.0,,439717,,,2235.5,2244.58,ZCE Rapeseed Meal,RM0
+2026-12-23,2201.0,2210.0,2170.0,2198.0,,577688,,,2235.0,2240.4,ZCE Rapeseed Meal,RM0
